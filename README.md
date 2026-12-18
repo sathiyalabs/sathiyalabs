@@ -16,11 +16,18 @@ Does knowing which files depend on a change help predict later bug fixes? I comp
 
 [Explore ImpactGraph](https://github.com/sathiyalabs/impactgraph-ai) · [Inspect the evaluation](https://github.com/sathiyalabs/impactgraph-ai/blob/main/results/evaluation.json)
 
+### StudySquad · A shared 3D study space
+
+Most "study together" apps are a video call with a to-do list bolted on. StudySquad is a shared 3D campus instead: live study tables, open textbooks, and academic tools, with Supabase Realtime keeping every device in sync and an email-OTP flow for sign-in. This is my main project right now and the one I'm actively building on.
+
+[Read the source](https://github.com/sathiyalabs/studysquad)
+
 ## More projects
 
 | Project | What to explore |
 | --- | --- |
 | [ProjectMatch](https://github.com/sathiyalabs/projectmatch) | Compare two possible teammates and see which missing capabilities each would bring to a hackathon team. |
+| [DukaanPulse](https://github.com/sathiyalabs/DukaanPulse) | A SaaS prototype for small shop owners to track sales and demand, with shared AI provider quotas across the app. |
 | [Milan ’26](https://github.com/sathiyalabs/Milan-) | Browse festival events and try the validated registration flow in my frontend prototype for SRMIST’s student tech-team selection. [Live festival demo](https://milanweb.vercel.app/) |
 | [Varnam Gifts](https://github.com/sathiyalabs/Varnamgifts) | Search a Next.js gift catalogue and open a WhatsApp enquiry with the chosen product already filled in. [Live catalogue](https://varnam-gifts-motion.thanish3475.chatgpt.site/) |
 | [VYOM X1](https://vyom-x1-ferrari-atelier.foamykoi2.chatgpt.site/) | Explore six Ferrari studies with exploded engineering views and procedural audio in an interactive automotive showcase. |
