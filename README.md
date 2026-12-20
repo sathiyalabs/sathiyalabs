@@ -4,6 +4,12 @@ I’m a first-year B.Tech Computer Science and Engineering (Core) student at SRM
 
 ## Featured work
 
+### StudySquad · A shared 3D study space
+
+Most "study together" apps are a video call with a to-do list bolted on. StudySquad is a shared 3D campus instead: live study tables, open textbooks, and academic tools, with Supabase Realtime keeping every device in sync and an email-OTP flow for sign-in. This is my main project right now and the one I'm actively building on.
+
+[Read the source](https://github.com/sathiyalabs/studysquad)
+
 ### DayPatch · A student planner for when the day slips
 
 If I start studying 45 minutes late, which work can I still finish before dinner and which work has to wait? DayPatch schedules around fixed commitments and deadlines, then shows exactly how much work spills over. I can try smaller targets before saving a change. The interactive demo and the planner in the workspace use the same TypeScript function.
@@ -15,12 +21,6 @@ If I start studying 45 minutes late, which work can I still finish before dinner
 Does knowing which files depend on a change help predict later bug fixes? I compared a model that uses lines changed with one that also counts direct and indirect dependencies. On the held-out portion of one Flask dataset, average precision rose from **0.309 to 0.575**. The repository includes the evaluation code and the underlying result.
 
 [Explore ImpactGraph](https://github.com/sathiyalabs/impactgraph-ai) · [Inspect the evaluation](https://github.com/sathiyalabs/impactgraph-ai/blob/main/results/evaluation.json)
-
-### StudySquad · A shared 3D study space
-
-Most "study together" apps are a video call with a to-do list bolted on. StudySquad is a shared 3D campus instead: live study tables, open textbooks, and academic tools, with Supabase Realtime keeping every device in sync and an email-OTP flow for sign-in. This is my main project right now and the one I'm actively building on.
-
-[Read the source](https://github.com/sathiyalabs/studysquad)
 
 ## More projects
 
