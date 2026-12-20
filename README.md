@@ -49,3 +49,5 @@ If I start studying 45 minutes late, which work can I still finish before dinner
 **Testing:** Vitest, Playwright, pytest
 
 I'm always happy to build with other students, especially at hackathons.
+
+<sub>The banner above is redrawn every day from my real contribution data by a GitHub Action: [script](scripts/render_banner.py) · [workflow](.github/workflows/banner.yml).</sub>
