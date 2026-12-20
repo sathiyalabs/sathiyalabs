@@ -3,7 +3,7 @@
 I’m a first-year B.Tech Computer Science and Engineering (Core) student at SRMIST, Kattankulathur. I build web apps in React and TypeScript and use Python to experiment with machine learning. Right now I’m learning C and data structures alongside those projects.
 
 ## Featured work
-
+ 
 ### StudySquad · A shared 3D study space
 
 Most "study together" apps are a video call with a to-do list bolted on. StudySquad is a shared 3D campus instead: live study tables, open textbooks, and academic tools, with Supabase Realtime keeping every device in sync and an email-OTP flow for sign-in. This is my main project right now and the one I'm actively building on.
